@@ -30,18 +30,20 @@
 ```
 backend/app/
   main.py  config.py  errors.py
-  api/v1/        엔드포인트: chat, classify, cases, stats, guides, feedback
+  api/v1/        엔드포인트: chat, conversations, feedback, classify, cases, stats, guides, laws, incident
   schemas/       Pydantic 요청·응답 (= API 명세)
   services/      흐름 조립 (대화 저장 등)
   repositories/  DB 읽기·쓰기만
   db/            테이블 정의, 세션
   rag/           질문 이해, 필터, 검색(vector·bm25·rrf), 답변, 인용 검증, 분류, 프롬프트
+  content/       사람이 검토한 고정 문서 (사고 대응 절차, decisions [29])
 backend/tests/   backend/alembic/
 frontend/        React + TypeScript + Vite
 .github/workflows/
 ```
 
 - 층을 지킨다: `api` → `services` → `repositories` / `rag`. `api`에서 DB나 OpenAI를 직접 부르지 않는다
+- `rag`는 검색할 때만 `repositories`를 읽는다. 쓰기(대화 저장 등)는 `services`만 한다. 자세한 층 규칙은 [docs/design/system_design.md](docs/design/system_design.md) 2장
 - **2순위라 나중에 추가하는 것**: `worker/`(Redis·arq, 업로드 분석과 함께, decisions [19]), 업로드·로그인·관리자 엔드포인트, `infra/`(AWS 배포)
 - 인증은 decisions [20]을 따른다: 1순위는 게스트 ID(대화 이력·피드백을 게스트 ID에 저장), JWT 로그인은 2순위
 
