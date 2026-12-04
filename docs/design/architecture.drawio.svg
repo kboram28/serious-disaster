@@ -1,0 +1,890 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" style="background: transparent; background-color: transparent; color-scheme: light;" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1252px" height="816px" viewBox="0 0 1252 816" id="ge-svg-eMPRsEkw50EZWz-4HS12" content="&lt;mxfile&gt;&lt;diagram id=&quot;arch&quot; name=&quot;전체 구성도&quot;&gt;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&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <style type="text/css">
+        @supports (color: light-dark(#000, #fff)) { #ge-svg-eMPRsEkw50EZWz-4HS12 { --ge-adaptive-fg: light-dark(#000000, var(--ge-light-color, #ffffff)); } }
+    </style>
+    <defs/>
+    <g>
+        <g data-cell-id="0">
+            <g data-cell-id="1">
+                <g data-cell-id="title">
+                    <g>
+                        <rect x="0" y="0" width="600" height="30" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-start; width: 1px; height: 1px; padding-top: 15px; margin-left: 2px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #1f3864; ">
+                                            <div style="display: inline-block; font-size: 18px; font-family: Helvetica; color: light-dark(#1f3864, #abc0e6); line-height: 1.2; pointer-events: all; font-weight: bold; white-space: nowrap; ">
+                                                산업재해 RAG 챗봇 V3: 전체 구성도
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="2" y="20" fill="#1f3864" font-family="Helvetica" font-size="18px" font-weight="bold" style="fill: light-dark(rgb(31, 56, 100), rgb(171, 192, 230));">
+                                    산업재해 RAG 챗봇 V3: 전체 구성도
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="ec2">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="220" y="45" width="730" height="510" fill="#f7f9fc" stroke="#8ea9c8" pointer-events="all" style="fill: light-dark(rgb(247, 249, 252), rgb(21, 23, 26)); stroke: light-dark(rgb(142, 169, 200), rgb(75, 98, 125));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 718px; height: 1px; padding-top: 58px; margin-left: 232px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #1f3864; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#1f3864, #abc0e6); line-height: 1.2; pointer-events: all; font-weight: bold; white-space: normal; word-wrap: normal; ">
+                                                AWS EC2 서버 1대 (탄력적 IP) · Docker Compose
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="232" y="71" fill="#1f3864" font-family="Helvetica" font-size="13px" font-weight="bold" style="fill: light-dark(rgb(31, 56, 100), rgb(171, 192, 230));">
+                                    AWS EC2 서버 1대 (탄력적 IP) · Docker Compose
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="prep">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="220" y="595" width="730" height="160" fill="#fafafa" stroke="#bfbfbf" stroke-dasharray="3 3" pointer-events="all" style="fill: light-dark(rgb(250, 250, 250), rgb(22, 22, 22)); stroke: light-dark(rgb(191, 191, 191), rgb(73, 73, 73));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 718px; height: 1px; padding-top: 608px; margin-left: 232px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #595959; ">
+                                            <div style="display: inline-block; font-size: 13px; font-family: Helvetica; color: light-dark(#595959, #a1a1a1); line-height: 1.2; pointer-events: all; font-weight: bold; white-space: normal; word-wrap: normal; ">
+                                                데이터 준비 (기본은 개발 PC, 필요하면 서버에서 실행 · 서비스 요청과 분리)
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="232" y="621" fill="#595959" font-family="Helvetica" font-size="13px" font-weight="bold" style="fill: light-dark(rgb(89, 89, 89), rgb(161, 161, 161));">
+                                    데이터 준비 (기본은 개발 PC, 필요하면 서버에서 실행 · 서비스 요청과 분리)
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="user">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="0" y="230" width="180" height="80" rx="12" ry="12" fill="#e1d5e7" stroke="#9673a6" pointer-events="all" style="fill: light-dark(rgb(225, 213, 231), rgb(57, 47, 63)); stroke: light-dark(rgb(150, 115, 166), rgb(149, 119, 163));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 178px; height: 1px; padding-top: 270px; margin-left: 1px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    사용자 브라우저
+                                                </b>
+                                                <br/>
+                                                React + TypeScript
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="90" y="267" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="90" y="267">
+                                        사용자 브라우저
+                                    </tspan>
+                                    <tspan x="90" y="281">
+                                        React + TypeScript
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="caddy">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="250" y="225" width="180" height="90" rx="13.5" ry="13.5" fill="#dae8fc" stroke="#6c8ebf" pointer-events="all" style="fill: light-dark(rgb(218, 232, 252), rgb(29, 41, 59)); stroke: light-dark(rgb(108, 142, 191), rgb(92, 121, 163));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 178px; height: 1px; padding-top: 270px; margin-left: 251px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    Caddy
+                                                </b>
+                                                <br/>
+                                                HTTPS 처리
+                                                <br/>
+                                                React 빌드 파일 제공
+                                                <br/>
+                                                /api는 백엔드로
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="340" y="253" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="340" y="253">
+                                        Caddy
+                                    </tspan>
+                                    <tspan x="340" y="267">
+                                        HTTPS 처리
+                                    </tspan>
+                                    <tspan x="340" y="281">
+                                        React 빌드 파일 제공
+                                    </tspan>
+                                    <tspan x="340" y="295">
+                                        /api는 백엔드로
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="api">
+                    <g>
+                        <rect x="520" y="195" width="210" height="150" rx="22.5" ry="22.5" fill="#dae8fc" stroke="#1f4e78" stroke-width="2" pointer-events="all" style="fill: light-dark(rgb(218, 232, 252), rgb(29, 41, 59)); stroke: light-dark(rgb(31, 78, 120), rgb(142, 182, 218));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 208px; height: 1px; padding-top: 270px; margin-left: 521px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    FastAPI 백엔드
+                                                </b>
+                                                <br/>
+                                                api → services →
+                                                <br/>
+                                                repositories / rag
+                                                <br/>
+                                                SSE · 요청 횟수 제한
+                                                <br/>
+                                                게스트 ID · 인용 확인
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="625" y="246" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="625" y="246">
+                                        FastAPI 백엔드
+                                    </tspan>
+                                    <tspan x="625" y="260">
+                                        api → services →
+                                    </tspan>
+                                    <tspan x="625" y="274">
+                                        repositories / rag
+                                    </tspan>
+                                    <tspan x="625" y="288">
+                                        SSE · 요청 횟수 제한
+                                    </tspan>
+                                    <tspan x="625" y="302">
+                                        게스트 ID · 인용 확인
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="db">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 520 427 C 520 420.37 567.01 415 625 415 C 652.85 415 679.55 416.26 699.25 418.51 C 718.94 420.77 730 423.82 730 427 L 730 513 C 730 519.63 682.99 525 625 525 C 567.01 525 520 519.63 520 513 Z" fill="#d5e8d4" stroke="#82b366" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(213, 232, 212), rgb(31, 47, 30)); stroke: light-dark(rgb(130, 179, 102), rgb(68, 110, 44));"/>
+                        <path d="M 730 427 C 730 433.63 682.99 439 625 439 C 567.01 439 520 433.63 520 427" fill="none" stroke="#82b366" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(130, 179, 102), rgb(68, 110, 44));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 208px; height: 1px; padding-top: 480px; margin-left: 521px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    PostgreSQL + pgvector
+                                                </b>
+                                                <br/>
+                                                조각·벡터
+                                                <br/>
+                                                대화·답변·피드백
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="625" y="470" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="625" y="470">
+                                        PostgreSQL + pgvector
+                                    </tspan>
+                                    <tspan x="625" y="484">
+                                        조각·벡터
+                                    </tspan>
+                                    <tspan x="625" y="498">
+                                        대화·답변·피드백
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="pdf">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 250 415 L 416 415 L 430 429 L 430 515 L 250 515 L 250 415 Z" fill="#f8cecc" stroke="#b85450" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(248, 206, 204), rgb(81, 45, 43)); stroke: light-dark(rgb(184, 84, 80), rgb(215, 129, 126));"/>
+                        <path d="M 416 415 L 416 429 L 430 429" fill="none" stroke="#b85450" stroke-miterlimit="10" pointer-events="all" style="stroke: light-dark(rgb(184, 84, 80), rgb(215, 129, 126));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 178px; height: 1px; padding-top: 465px; margin-left: 251px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    지침 원본 PDF
+                                                </b>
+                                                <br/>
+                                                서버 디스크, 약 460MB
+                                                <br/>
+                                                그림 잘라 보여 주기
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="340" y="455" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="340" y="455">
+                                        지침 원본 PDF
+                                    </tspan>
+                                    <tspan x="340" y="469">
+                                        서버 디스크, 약 460MB
+                                    </tspan>
+                                    <tspan x="340" y="483">
+                                        그림 잘라 보여 주기
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="redis">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="790" y="75" width="130" height="55" rx="8.25" ry="8.25" fill="#ffffff" stroke="#999999" stroke-dasharray="3 3" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 128px; height: 1px; padding-top: 103px; margin-left: 791px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #666666; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#666666, #959595); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    Redis
+                                                </b>
+                                                (2순위)
+                                                <br/>
+                                                작업 대기열
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="855" y="99" fill="#666666" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(102, 102, 102), rgb(149, 149, 149));">
+                                    <tspan x="855" y="99">
+                                        Redis (2순위)
+                                    </tspan>
+                                    <tspan x="855" y="113">
+                                        작업 대기열
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="worker">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="790" y="155" width="130" height="70" rx="10.5" ry="10.5" fill="#ffffff" stroke="#999999" stroke-dasharray="3 3" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 128px; height: 1px; padding-top: 190px; margin-left: 791px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #666666; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#666666, #959595); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    arq 작업자
+                                                </b>
+                                                (2순위)
+                                                <br/>
+                                                업로드·사진 분석
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="855" y="187" fill="#666666" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(102, 102, 102), rgb(149, 149, 149));">
+                                    <tspan x="855" y="187">
+                                        arq 작업자 (2순위)
+                                    </tspan>
+                                    <tspan x="855" y="201">
+                                        업로드·사진 분석
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="cron">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="790" y="415" width="130" height="110" rx="16.5" ry="16.5" fill="#dae8fc" stroke="#6c8ebf" pointer-events="all" style="fill: light-dark(rgb(218, 232, 252), rgb(29, 41, 59)); stroke: light-dark(rgb(108, 142, 191), rgb(92, 121, 163));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 128px; height: 1px; padding-top: 470px; margin-left: 791px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    정리 작업
+                                                </b>
+                                                (하루 1번)
+                                                <br/>
+                                                90일 지난 대화 삭제
+                                                <br/>
+                                                DB 백업
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="855" y="460" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="855" y="460">
+                                        정리 작업 (하루 1번)
+                                    </tspan>
+                                    <tspan x="855" y="474">
+                                        90일 지난 대화 삭제
+                                    </tspan>
+                                    <tspan x="855" y="488">
+                                        DB 백업
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="openai">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="1050" y="215" width="200" height="110" rx="16.5" ry="16.5" fill="#fff2cc" stroke="#d6b656" pointer-events="all" style="fill: light-dark(rgb(255, 242, 204), rgb(40, 29, 0)); stroke: light-dark(rgb(214, 182, 86), rgb(109, 81, 0));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 198px; height: 1px; padding-top: 270px; margin-left: 1051px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    OpenAI API
+                                                </b>
+                                                <br/>
+                                                질문 이해 · 답변 생성
+                                                <br/>
+                                                임베딩 · 재해 분류
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="1150" y="260" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="1150" y="260">
+                                        OpenAI API
+                                    </tspan>
+                                    <tspan x="1150" y="274">
+                                        질문 이해 · 답변 생성
+                                    </tspan>
+                                    <tspan x="1150" y="288">
+                                        임베딩 · 재해 분류
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="github">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="1050" y="45" width="200" height="90" rx="13.5" ry="13.5" fill="#fff2cc" stroke="#d6b656" pointer-events="all" style="fill: light-dark(rgb(255, 242, 204), rgb(40, 29, 0)); stroke: light-dark(rgb(214, 182, 86), rgb(109, 81, 0));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 198px; height: 1px; padding-top: 90px; margin-left: 1051px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    GitHub
+                                                </b>
+                                                <br/>
+                                                저장소 + Actions(CI)
+                                                <br/>
+                                                테스트 · ruff · 커버리지
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="1150" y="80" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="1150" y="80">
+                                        GitHub
+                                    </tspan>
+                                    <tspan x="1150" y="94">
+                                        저장소 + Actions(CI)
+                                    </tspan>
+                                    <tspan x="1150" y="108">
+                                        테스트 · ruff · 커버리지
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="backup">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="1050" y="430" width="200" height="80" rx="12" ry="12" fill="#ffffff" stroke="#999999" stroke-dasharray="3 3" pointer-events="all" style="fill: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 198px; height: 1px; padding-top: 470px; margin-left: 1051px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #666666; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: light-dark(#666666, #959595); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    백업 보관
+                                                </b>
+                                                <br/>
+                                                서버 디스크 / S3 (미정)
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="1150" y="467" fill="#666666" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: light-dark(rgb(102, 102, 102), rgb(149, 149, 149));">
+                                    <tspan x="1150" y="467">
+                                        백업 보관
+                                    </tspan>
+                                    <tspan x="1150" y="481">
+                                        서버 디스크 / S3 (미정)
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="sources">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="1050" y="635" width="200" height="100" rx="15" ry="15" fill="#fff2cc" stroke="#d6b656" pointer-events="all" style="fill: light-dark(rgb(255, 242, 204), rgb(40, 29, 0)); stroke: light-dark(rgb(214, 182, 86), rgb(109, 81, 0));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 198px; height: 1px; padding-top: 685px; margin-left: 1051px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    공공 데이터
+                                                </b>
+                                                <br/>
+                                                국가법령정보 API (등록 IP만)
+                                                <br/>
+                                                공공데이터포털 API
+                                                <br/>
+                                                KOSHA GUIDE
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="1150" y="668" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="1150" y="668">
+                                        공공 데이터
+                                    </tspan>
+                                    <tspan x="1150" y="682">
+                                        국가법령정보 API (등록 IP만)
+                                    </tspan>
+                                    <tspan x="1150" y="696">
+                                        공공데이터포털 API
+                                    </tspan>
+                                    <tspan x="1150" y="710">
+                                        KOSHA GUIDE
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="collect">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="760" y="645" width="170" height="80" rx="12" ry="12" fill="#dae8fc" stroke="#6c8ebf" pointer-events="all" style="fill: light-dark(rgb(218, 232, 252), rgb(29, 41, 59)); stroke: light-dark(rgb(108, 142, 191), rgb(92, 121, 163));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 168px; height: 1px; padding-top: 685px; margin-left: 761px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    collectors/
+                                                </b>
+                                                <br/>
+                                                법령 · 재해사례 · 지침 수집
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="845" y="682" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="845" y="682">
+                                        collectors/
+                                    </tspan>
+                                    <tspan x="845" y="696">
+                                        법령 · 재해사례 · 지침 수집
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="pipe">
+                    <g transform="translate(0.5,0.5)">
+                        <rect x="520" y="645" width="210" height="80" rx="12" ry="12" fill="#dae8fc" stroke="#6c8ebf" pointer-events="all" style="fill: light-dark(rgb(218, 232, 252), rgb(29, 41, 59)); stroke: light-dark(rgb(108, 142, 191), rgb(92, 121, 163));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 208px; height: 1px; padding-top: 685px; margin-left: 521px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; ">
+                                            <div style="display: inline-block; font-size: 12px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                <b>
+                                                    pipeline/
+                                                </b>
+                                                <br/>
+                                                정제 · 조각 나누기
+                                                <br/>
+                                                임베딩 (OpenAI 사용)
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="625" y="675" fill="#000000" font-family="Helvetica" font-size="12px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="625" y="675">
+                                        pipeline/
+                                    </tspan>
+                                    <tspan x="625" y="689">
+                                        정제 · 조각 나누기
+                                    </tspan>
+                                    <tspan x="625" y="703">
+                                        임베딩 (OpenAI 사용)
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="legend">
+                    <g>
+                        <rect x="0" y="775" width="1250" height="40" fill="none" stroke="none" pointer-events="all"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe flex-start; justify-content: unsafe flex-start; width: 1248px; height: 1px; padding-top: 782px; margin-left: 2px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: left; color: #595959; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#595959, #a1a1a1); line-height: 1.2; pointer-events: all; white-space: normal; word-wrap: normal; ">
+                                                실선: 1순위 · 점선: 2순위 또는 미정
+                                                <br/>
+                                                결정 기록: [14] FastAPI · [17] pgvector · [19] Redis·arq · [20] 게스트 ID · [21] React · [22] EC2·Compose·Caddy · [23] SSE · [26] 지침 그림
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="2" y="793" fill="#595959" font-family="Helvetica" font-size="11px" style="fill: light-dark(rgb(89, 89, 89), rgb(161, 161, 161));">
+                                    <tspan x="2" y="793">
+                                        실선: 1순위 · 점선: 2순위 또는 미정
+                                    </tspan>
+                                    <tspan x="2" y="806">
+                                        결정 기록: [14] FastAPI · [17] pgvector · [19] Redis·arq · [20] 게스트 ID · [21] React · [22] EC2·Compose·Caddy · [23] SSE · [26] 지침 그림
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="e1">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 180 270 L 241.88 270" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 248.88 270 L 241.88 273.5 L 241.88 266.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 270px; margin-left: 215px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                                HTTPS
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="215" y="273" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    HTTPS
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="e2">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 430 270 L 511.88 270" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 518.88 270 L 511.88 273.5 L 511.88 266.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 270px; margin-left: 475px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                                /api, SSE
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="475" y="273" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    /api, SSE
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="e3">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 625 345 L 625 406.88" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 625 413.88 L 621.5 406.88 L 628.5 406.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 380px; margin-left: 625px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                                읽기·쓰기
+                                                <br/>
+                                                벡터 검색
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="625" y="377" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    <tspan x="625" y="377">
+                                        읽기·쓰기
+                                    </tspan>
+                                    <tspan x="625" y="390">
+                                        벡터 검색
+                                    </tspan>
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="e4">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 520 330 L 340 330 L 340 406.88" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 340 413.88 L 336.5 406.88 L 343.5 406.88 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 330px; margin-left: 440px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                                그림 자르기
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="440" y="333" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    그림 자르기
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="e5">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 730 270 L 1041.88 270" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 1048.88 270 L 1041.88 273.5 L 1041.88 266.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 270px; margin-left: 890px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                                HTTPS, 다시 시도 2번
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="890" y="273" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    HTTPS, 다시 시도 2번
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="e6">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 625 195 L 625 102.5 L 781.88 102.5" fill="none" stroke="#999999" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                        <path d="M 788.88 102.5 L 781.88 106 L 781.88 99 Z" fill="#999999" stroke="#999999" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(153, 153, 153), rgb(106, 106, 106)); stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 103px; margin-left: 661px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #666666; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#666666, #959595); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                                작업 등록
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="661" y="106" fill="#666666" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(102, 102, 102), rgb(149, 149, 149));">
+                                    작업 등록
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="e7">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 855 130 L 855 146.88" fill="none" stroke="#999999" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                        <path d="M 855 153.88 L 851.5 146.88 L 858.5 146.88 Z" fill="#999999" stroke="#999999" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(153, 153, 153), rgb(106, 106, 106)); stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                    </g>
+                </g>
+                <g data-cell-id="e8">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 920 190 L 1150 190 L 1150 206.88" fill="none" stroke="#999999" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                        <path d="M 1150 213.88 L 1146.5 206.88 L 1153.5 206.88 Z" fill="#999999" stroke="#999999" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(153, 153, 153), rgb(106, 106, 106)); stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                    </g>
+                </g>
+                <g data-cell-id="e9">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 790 470 L 738.12 470" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 731.12 470 L 738.12 466.5 L 738.12 473.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="e10">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 920 470 L 1041.88 470" fill="none" stroke="#999999" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                        <path d="M 1048.88 470 L 1041.88 473.5 L 1041.88 466.5 Z" fill="#999999" stroke="#999999" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(153, 153, 153), rgb(106, 106, 106)); stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 470px; margin-left: 985px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #666666; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#666666, #959595); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                                백업 파일
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="985" y="473" fill="#666666" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(102, 102, 102), rgb(149, 149, 149));">
+                                    백업 파일
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="e11">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1050 90 L 1000 90 L 1000 96 L 958.12 96" fill="none" stroke="#999999" stroke-miterlimit="10" stroke-dasharray="3 3" pointer-events="stroke" style="stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                        <path d="M 951.12 96 L 958.12 92.5 L 958.12 99.5 Z" fill="#999999" stroke="#999999" stroke-miterlimit="10" pointer-events="all" style="fill: light-dark(rgb(153, 153, 153), rgb(106, 106, 106)); stroke: light-dark(rgb(153, 153, 153), rgb(106, 106, 106));"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 93px; margin-left: 1000px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #666666; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: light-dark(#666666, #959595); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                                배포 (미정)
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="1000" y="96" fill="#666666" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: light-dark(rgb(102, 102, 102), rgb(149, 149, 149));">
+                                    배포 (미정)
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+                <g data-cell-id="e12">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 1050 685 L 938.12 685" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 931.12 685 L 938.12 681.5 L 938.12 688.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="e13">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 760 685 L 738.12 685" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 731.12 685 L 738.12 681.5 L 738.12 688.5 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                </g>
+                <g data-cell-id="e14">
+                    <g transform="translate(0.5,0.5)">
+                        <path d="M 625 645 L 625 533.12" fill="none" stroke="#000000" stroke-miterlimit="10" pointer-events="stroke" style="stroke: var(--ge-adaptive-fg, #000000);"/>
+                        <path d="M 625 526.12 L 628.5 533.12 L 621.5 533.12 Z" fill="#000000" stroke="#000000" stroke-miterlimit="10" pointer-events="all" style="fill: var(--ge-adaptive-fg, #000000); stroke: var(--ge-adaptive-fg, #000000);"/>
+                    </g>
+                    <g>
+                        <g>
+                            <switch>
+                                <foreignObject style="overflow: visible; text-align: left;" pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility">
+                                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe center; width: 1px; height: 1px; padding-top: 575px; margin-left: 625px;">
+                                        <div style="box-sizing: border-box; font-size: 0; text-align: center; color: #000000; background-color: #ffffff; ">
+                                            <div style="display: inline-block; font-size: 11px; font-family: Helvetica; color: var(--ge-adaptive-fg, #000000); line-height: 1.2; pointer-events: all; background-color: light-dark(#ffffff, #121212); white-space: nowrap; ">
+                                                조각·벡터 적재
+                                            </div>
+                                        </div>
+                                    </div>
+                                </foreignObject>
+                                <text x="625" y="578" fill="#000000" font-family="Helvetica" font-size="11px" text-anchor="middle" style="fill: var(--ge-adaptive-fg, #000000);">
+                                    조각·벡터 적재
+                                </text>
+                            </switch>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <switch>
+        <g requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility"/>
+        <a transform="translate(0,-5)" xlink:href="https://www.drawio.com/doc/faq/svg-export-text-problems" target="_blank">
+            <text text-anchor="middle" font-size="10px" x="50%" y="100%">
+                Text is not SVG - cannot display
+            </text>
+        </a>
+    </switch>
+</svg>
