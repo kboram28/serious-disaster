@@ -30,7 +30,7 @@
 ```
 backend/app/
   main.py  config.py  errors.py
-  api/v1/        엔드포인트: chat, conversations, feedback, classify, cases, stats, guides, laws, incident
+  api/v1/        엔드포인트: auth, me, chat, conversations, feedback, classify, cases, stats, guides, laws, incident
   schemas/       Pydantic 요청·응답 (= API 명세)
   services/      흐름 조립 (대화 저장 등)
   repositories/  DB 읽기·쓰기만
@@ -44,8 +44,8 @@ frontend/        React + TypeScript + Vite
 
 - 층을 지킨다: `api` → `services` → `repositories` / `rag`. `api`에서 DB나 OpenAI를 직접 부르지 않는다
 - `rag`는 검색할 때만 `repositories`를 읽는다. 쓰기(대화 저장 등)는 `services`만 한다. 자세한 층 규칙은 [docs/design/system_design.md](docs/design/system_design.md) 2장
-- **2순위라 나중에 추가하는 것**: `worker/`(Redis·arq, 업로드 분석과 함께, decisions [19]), 업로드·로그인·관리자 엔드포인트, `infra/`(AWS 배포)
-- 인증은 decisions [20]을 따른다: 1순위는 게스트 ID(대화 이력·피드백을 게스트 ID에 저장), JWT 로그인은 2순위
+- **2순위라 나중에 추가하는 것**: `worker/`(Redis·arq, 업로드 분석과 함께, decisions [19]), 업로드·사진·관리자·결제 엔드포인트, `infra/`(AWS 배포)
+- 인증과 이용 등급은 decisions [20], [34]를 따른다: JWT 로그인은 1순위. 게스트는 질문만 하고 대화를 저장하지 않으며, 대화 이력·피드백은 회원만 쓴다. 등급별 이용 한도(게스트·무료·유료)를 둔다
 
 ## 3. 코드 규칙
 
