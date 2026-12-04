@@ -90,7 +90,7 @@ backend/app/
   errors.py      공통 오류 형식
   api/v1/
     deps.py          현재 사용자 확인(로그인 토큰 → 회원·등급 / 없으면 게스트 ID 확인·발급), 이용 한도
-    auth.py          회원가입·로그인·연장·로그아웃 (7번 흐름)
+    auth.py          회원가입·로그인·연장·로그아웃·탈퇴 (7번 흐름)
     me.py            현재 사용자: 등급, 오늘 남은 질문 수. 화면이 처음 열릴 때 부르며 방문을 기록 (5.0)
     chat.py          질문 → SSE 답변 (1·2번 흐름)
     conversations.py 대화 목록·열기·지우기, 회원만 (5.1)
@@ -108,7 +108,7 @@ backend/app/
     stats_service.py        공통 집계 (통계 화면, 사례 건수, 챗봇 통계 질문이 함께 씀)
     case_service.py · classify_service.py · conversation_service.py · feedback_service.py
     source_service.py       지침·조문 원문 조회, 폐지 지침 안내, 그림 자르기
-    auth_service.py         가입(bcrypt), 로그인, 토큰 발급·연장·폐기
+    auth_service.py         가입(bcrypt), 로그인, 토큰 발급·연장·폐기, 탈퇴(한 트랜잭션 삭제)
     usage_service.py        등급별 이용 한도 세기 (4.3)
     visit_service.py        방문 기록 (하루 한 줄)
     cleanup.py              밤 집계(일별 방문 통계) 후 90일 지난 회원 대화·방문 기록·게스트 삭제 (정리 작업이 부름)
@@ -144,6 +144,7 @@ backend/alembic/ DB 구조 변경 이력 (마이그레이션)
 | 현재 사용자 확인 (로그인 토큰 / 게스트 ID 확인·발급) | `api/v1/deps.py` |
 | 이용 한도 (등급별) | `api/v1/deps.py` → `usage_service` |
 | 회원가입·로그인·연장·로그아웃 | `api/v1/auth.py` → `auth_service` → `account_repo`, `token_repo` |
+| 탈퇴 | `api/v1/auth.py` → `auth_service` → `account_repo`, `conversation_repo`, `token_repo`, `guest_repo` (한 트랜잭션) |
 | 방문 기록 | `api/v1/me.py` → `visit_service` → `guest_repo` |
 | 질문 형식 확인 | `schemas/` (Pydantic) |
 | 앞 대화 조건 가져오기 | 회원: `conversation_service` → `message_repo` / 게스트: 요청에 담긴 앞 대화 (`schemas/`) |
@@ -309,6 +310,7 @@ sequenceDiagram
 - `SameSite=Lax`: 다른 사이트에서 몰래 보내는 쓰기 요청(CSRF)에 쿠키가 붙지 않음
 - **access 토큰도 쿠키에 둔다 (결정 [35])**: 화면 메모리에 두면 새로고침마다 다시 받아야 하고, XSS가 있으면 읽힌다. 쿠키로 두면 게스트 ID와 같은 방식이라 단순하다. 쓰기 요청은 SameSite=Lax로 막고, 상태를 바꾸는 요청은 GET으로 만들지 않는다
 - **확인**: 게스트 ID 형식이 UUID가 아니면 400. 대화·답변·피드백은 회원만 쓰고, 열거나 바꿀 때는 항상 주인이 이 계정인지 확인해 아니면 404. 게스트가 요청하면 401
+- **지워진 계정**: access 토큰은 서명만 확인하므로, 회원 요청은 등급을 읽을 때 계정이 실제로 있는지도 확인한다. 탈퇴한 계정의 남은 토큰은 401 (결정 [36])
 - **화면과 같은 주소**: Caddy가 화면과 `/api`를 같은 도메인으로 내보내므로 쿠키가 그대로 붙고 CORS 설정이 필요 없다. 로컬 개발은 Vite의 프록시로 같은 효과를 낸다
 - 토큰과 게스트 ID의 차이(왜 하나는 서버에 기록하고 하나는 안 하나)는 결정 [20], [33]
 
@@ -359,6 +361,7 @@ sequenceDiagram
 
 - 요청마다 DB 세션을 하나 열고, 요청이 끝나면 닫는다 (FastAPI 의존성)
 - 저장의 시작과 끝(커밋)은 `services`가 정한다. 예: 대화 지우기는 대화·답변·피드백 삭제를 한 트랜잭션으로 묶어, 일부만 지워지는 일이 없게 한다
+- 탈퇴도 한 트랜잭션: 계정, 그 계정의 대화·답변·피드백, refresh 토큰 삭제와 방문 기록의 계정 ID 비우기를 함께 커밋한다. 중간에 실패하면 모두 되돌려 계정만 남거나 대화만 남는 일이 없게 한다 (결정 [36])
 - 스트리밍 답변은 끝까지 받고 인용 확인까지 마친 뒤에 한 번에 저장한다 (중단되면 저장하지 않음)
 
 ### 4.8 정리 작업
