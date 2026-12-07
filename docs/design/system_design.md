@@ -455,7 +455,7 @@ flowchart LR
 | 파일 업로드 분석 (FR-11) | `api/v1/uploads.py`, `worker/`(arq 작업자), Compose의 `redis`·`worker`, 분석 작업 테이블 | 재해 분류를 `rag/classify.py`에 두어 화면 요청과 작업자가 함께 씀. 오류 형식에 413을 미리 넣어 둠 (4.1) |
 | 사진 분석 (FR-12) | `rag/vision.py`, 업로드와 같은 작업 구조, 사진 사용 횟수 저장 | 검색과 인용 확인을 `rag/search/`, `rag/citations.py`에 두어 챗봇과 함께 씀. 사진 한도도 `usage_service`에서 셈 (4.3) |
 | 관리자 통계 (FR-14) | `api/v1/admin.py`, `services/admin_service.py` | 계정에 운영자 권한 표시 자리. 답변마다 "근거 없음" 여부 (3.1), 피드백 이유 (프로세스 플로우 5.2), 일별 방문 통계 (4.8)를 1순위부터 쌓음 |
-| 요금제·테스트 결제 (FR-16) | `api/v1/payments.py`, `services/payment_service.py`, 결제 테이블, 결제대행사 테스트 키 | 계정에 이용 등급과 유료 만료 일시 자리. `usage_service`가 등급을 보고 한도를 고름 (4.3). 만료는 요청 때 확인 (프로세스 플로우 11번) |
+| 요금제·테스트 결제 (FR-16) | `api/v1/payments.py`, `services/payment_service.py`, 결제 테이블, 결제대행사 테스트 키 | 계정에 유료 만료 일시 자리 (이용 등급은 저장하지 않고 이 값으로 계산). `usage_service`가 등급을 보고 한도를 고름 (4.3). 만료는 요청 때 확인 (프로세스 플로우 11번) |
 | AWS 배포 | 배포 스크립트 또는 GitHub Actions 배포 | 로컬·CI·서버가 같은 Compose 파일을 씀 (5.2) |
 | 이용 한도 세는 곳 이동 | Redis에 세기 | 한도 코드를 `usage_service` 한 곳에 두어, 세는 장소만 메모리 → Redis로 바꾸면 되게 함 (4.3) |
 
