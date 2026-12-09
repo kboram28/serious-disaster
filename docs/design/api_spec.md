@@ -7,8 +7,9 @@
 
 | 항목 | 내용 |
 |---|---|
-| 버전 | 1.0 |
+| 버전 | 1.1 |
 | 작성일 | 2026-12-08 |
+| 고친 내용 | 1.1 (2026-12-09): 대화 열기에 `messages[].notice` 추가, 챗봇 질문의 notice를 저장 (결정 [38], 화면 설계 S01에서 발견) |
 | 기준 주소 | `/api/v1` (아래 경로는 모두 이 뒤에 붙음) |
 | API 수 | 1순위 20개 (상세 포함), 2순위 7개 (목록만, 2순위 설계 때 상세) |
 | 관련 문서 | [PRD](PRD.md), [프로세스 플로우](process_flow.md), [시스템 설계](system_design.md), [ERD](erd.md) |
@@ -277,7 +278,7 @@ refresh 토큰을 폐기하고 로그인 쿠키를 지운다
 | 칸 | 타입 | 필수 | 설명 | 예시 | 제약·허용값 | 비고 |
 |---|---|---|---|---|---|---|
 | (스트림) |  |  | 200, Content-Type: text/event-stream. 이벤트 순서: [notice] → token × N → citations → done. 도중 실패면 [notice] → token × k → error |  | 이벤트 하나 = event: 이름 + data: JSON 한 줄 | SSE (결정 [23]). EventSource는 GET만 되고 본문을 못 보내서, 화면은 fetch의 스트림으로 읽음. 질문은 상태를 바꾸는 요청이라 GET으로 만들지 않음 (결정 [35]). Cache-Control: no-cache, Caddy가 모아 두지 않고 바로 흘려보내게 설정 (첫 글자 3초) (👤 2026-12-08) |
-| `notice.kind` | string | Y | 고정 안내의 종류 | INCIDENT | INCIDENT(사고 대응), LEGAL(법 위반 판단 질문) | 의도가 둘 중 하나일 때만, 답변 조각보다 먼저 한 번. LLM이 쓰지 않는 고정 문구 (👤 2026-12-08) |
+| `notice.kind` | string | Y | 고정 안내의 종류 | INCIDENT | INCIDENT(사고 대응), LEGAL(법 위반 판단 질문) | 의도가 둘 중 하나일 때만, 답변 조각보다 먼저 한 번. LLM이 쓰지 않는 고정 문구 (👤 2026-12-08). 답변과 함께 messages.notice_kind에 저장해 대화를 다시 열 때도 보임 (결정 [38]) |
 | `notice.incident` | object | N | 사고 대응 절차. INCIDENT가 아니면 null |  |  | GET /incident 응답과 같은 모양 (notice, steps[], reviewed_date, disclaimer). FR-07-1~4, 결정 [29] |
 | `notice.message` | string | N | 법 위반 질문 안내. LEGAL이 아니면 null | 위반 여부는 판단하지 않습니다. 노무사·변호사 상담 또는 고용노동부 고객상담센터(1350)를 이용해 주세요 |  | FR-03-5. 관련 조문은 이어지는 답변과 인용으로 보여 줌 (👤 2026-12-08) |
 | `token.text` | string | Y | 답변 조각 | 건설업 |  | OpenAI가 보내는 대로 바로 넘김 (FR-04-1). 날 글자가 아니라 JSON으로 감쌈: SSE는 줄바꿈이 구분자라 답변의 줄바꿈이 잘리기 때문 (👤 2026-12-08). 근거 없음·범위 밖 질문은 정해진 문장을 한 번에 보냄 (LLM 안 부름) |
@@ -361,6 +362,7 @@ refresh 토큰을 폐기하고 로그인 쿠키를 지운다
 | `messages[].content` | string | Y | 글 내용 | 건설업 떨어짐 사례는 … |  | messages.content. 화면은 마크다운이 아닌 글자로 표시 (XSS 방지) |
 | `messages[].created_at` | datetime | Y | 보낸 일시 | 2026-12-08T03:00:05Z |  |  |
 | `messages[].no_evidence` | boolean | N | 근거를 찾지 못한 답변인가. 질문은 null | false |  | messages.no_evidence |
+| `messages[].notice` | object | N | 답변 위에 보였던 고정 안내. 없거나 질문이면 null |  |  | 챗봇 질문의 notice 이벤트와 같은 모양 (kind, incident, message). messages.notice_kind만 저장하고, 절차·문구는 서버가 고정 문서에서 채움 → 문서가 고쳐지면 최신 절차가 보임 (검토일 표시). FR-07-1, FR-03-5, 결정 [38] (👤 2026-12-09) |
 | `messages[].citations[].position` | integer | Y | 답변 안의 인용 순서 | 1 | 1부터 | citations.position. 질문이면 citations는 빈 목록 |
 | `messages[].citations[].evidence_kind` | string | Y | 근거 종류 | CASE | CASE, GUIDE_CHUNK, LAW (근거 종류) | citations.evidence_kind. 화면이 이 값으로 원문 API를 고름 (사례 상세 / 지침 조각 원문 / 조문 원문) |
 | `messages[].citations[].evidence_id` | string | Y | 근거 번호 | E001 |  | citations.evidence_id |

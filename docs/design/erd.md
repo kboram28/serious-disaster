@@ -8,8 +8,9 @@
 
 | 항목 | 내용 |
 |---|---|
-| 버전 | 1.0 |
+| 버전 | 1.1 |
 | 작성일 | 2026-12-08 |
+| 고친 내용 | 1.1 (2026-12-09): `messages.notice_kind` 추가 (결정 [38]) |
 | DB | PostgreSQL + pgvector (결정 [17]) |
 | 테이블 | 17개 (1순위 15개, 2순위 2개: `analysis_jobs`, `payments`) |
 | 관련 문서 | [PRD](PRD.md), [프로세스 플로우](process_flow.md), [시스템 설계](system_design.md) |
@@ -82,6 +83,7 @@ erDiagram
         text content "내용"
         jsonb understanding "이해한 조건 (선택)"
         boolean no_evidence "근거 없음 (선택)"
+        varchar notice_kind "고정 안내 종류 (선택)"
         timestamptz created_at "만든 일시"
     }
     cases {
