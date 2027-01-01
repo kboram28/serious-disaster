@@ -8,11 +8,11 @@
 
 | 항목 | 내용 |
 |---|---|
-| 버전 | 1.1 |
+| 버전 | 1.2 |
 | 작성일 | 2026-12-08 |
-| 고친 내용 | 1.1 (2026-12-09): `messages.notice_kind` 추가 (결정 [38]) |
+| 고친 내용 | 1.1 (2026-12-09): `messages.notice_kind` 추가 (결정 [38])<br>1.2 (2027-01-01): 이메일 인증 (`accounts.email_verified_at`, 테이블 `email_verifications`, 결정 [41]), 답변 잘림 표시 (`messages.truncated`, 결정 [40]), 소셜 로그인 자리 (`accounts.password_hash`를 선택으로, 2순위 테이블 `social_accounts`, 결정 [42]) |
 | DB | PostgreSQL + pgvector (결정 [17]) |
-| 테이블 | 17개 (1순위 15개, 2순위 2개: `analysis_jobs`, `payments`) |
+| 테이블 | 19개 (1순위 16개, 2순위 3개: `analysis_jobs`, `payments`, `social_accounts`) |
 | 관련 문서 | [PRD](PRD.md), [프로세스 플로우](process_flow.md), [시스템 설계](system_design.md) |
 
 ## 1. ERD
@@ -24,6 +24,7 @@
 ```mermaid
 erDiagram
     accounts ||..o{ refresh_tokens : "발급"
+    accounts ||..o{ email_verifications : "인증 요청"
     accounts ||..o{ conversations : "가짐"
     conversations ||..|{ messages : "담음"
     messages ||..o| feedbacks : "평가받음"
@@ -36,14 +37,16 @@ erDiagram
     guide_chunks ||--o{ guide_chunk_figures : "보여줌"
     guide_figures ||--o{ guide_chunk_figures : "나옴"
     accounts ||..o{ payments : "결제"
+    accounts ||..o{ social_accounts : "연결"
     accounts |o..o{ analysis_jobs : "요청"
     guests |o..o{ analysis_jobs : "요청"
     accounts {
         bigint id PK "계정 ID"
         varchar email UK "이메일"
-        varchar password_hash "비밀번호 해시"
+        varchar password_hash "비밀번호 해시 (선택)"
         varchar role "권한"
         timestamptz paid_until "유료 만료 일시 (선택)"
+        timestamptz email_verified_at "이메일 인증 일시 (선택)"
         timestamptz created_at "만든 일시"
         timestamptz updated_at "바뀐 일시"
     }
@@ -54,6 +57,14 @@ erDiagram
         timestamptz created_at "발급 일시"
         timestamptz expires_at "만료 일시"
         timestamptz revoked_at "폐기 일시 (선택)"
+    }
+    email_verifications {
+        bigint id PK "인증 요청 ID"
+        bigint account_id FK "계정 ID"
+        varchar token_hash UK "토큰 해시"
+        timestamptz created_at "보낸 일시"
+        timestamptz expires_at "만료 일시"
+        timestamptz used_at "쓴 일시 (선택)"
     }
     guests {
         uuid id PK "게스트 ID"
@@ -83,6 +94,7 @@ erDiagram
         text content "내용"
         jsonb understanding "이해한 조건 (선택)"
         boolean no_evidence "근거 없음 (선택)"
+        boolean truncated "잘림 (선택)"
         varchar notice_kind "고정 안내 종류 (선택)"
         timestamptz created_at "만든 일시"
     }
@@ -196,6 +208,13 @@ erDiagram
         timestamptz approved_at "승인 일시 (선택)"
         timestamptz created_at "만든 일시"
     }
+    social_accounts {
+        bigint id PK "소셜 계정 ID"
+        bigint account_id FK "계정 ID"
+        varchar provider "제공자"
+        varchar provider_user_id "제공자 쪽 사용자 번호"
+        timestamptz created_at "연결 일시"
+    }
     citations {
         bigint id PK "인용 ID"
         uuid message_id FK "메시지 ID"
@@ -219,8 +238,9 @@ erDiagram
 
 | 테이블 | 한 행 | PK | 외래 키 (부모 삭제 시) | 보관 |
 |---|---|---|---|---|
-| `accounts` 계정 | 가입한 회원 한 명 | `id` (숫자) | | 탈퇴할 때까지 (결정 [36]) |
+| `accounts` 계정 | 가입한 회원 한 명 | `id` (숫자) | | 탈퇴할 때까지 (결정 [36]). 인증하지 않은 계정은 가입 7일 뒤 삭제 (결정 [41]) |
 | `refresh_tokens` 로그인 토큰 | 기기 하나에 발급한 refresh 토큰 | `id` (숫자) | `account_id` → accounts (같이 삭제) | 만료(7일)까지. 로그아웃해도 만료까지 남겨 재사용 감지 |
+| `email_verifications` 이메일 인증 | 인증 메일 한 통의 토큰 | `id` (숫자) | `account_id` → accounts (같이 삭제) | 만료(보낸 뒤 24시간)까지. 다시 보내면 앞 토큰은 바로 삭제 |
 | `guests` 게스트 | 게스트 ID를 받은 브라우저 하나 (회원 브라우저 포함) | `id` (UUID) | | 마지막 방문 후 90일 |
 | `visits` 방문 기록 | 브라우저 하나의 하루 방문 | `guest_id` + `visit_date` | `guest_id` → guests (같이 삭제)<br>`account_id` → accounts (NULL로) | 90일. 지우기 전에 밤 집계 |
 | `daily_visit_stats` 일별 방문 통계 | 하루의 방문 합계 | `stat_date` | 없음 (집계 테이블) | 계속 (ID가 없음) |
@@ -251,6 +271,7 @@ erDiagram
 |---|---|---|---|---|
 | `analysis_jobs` 분석 작업 | 엑셀·사진 분석 요청 하나 | `id` (UUID) | `account_id` → accounts, `guest_id` → guests (같이 삭제, 둘 중 하나는 있어야 함) | 보관 기간, 행별 결과를 따로 둘지 |
 | `payments` 결제 | 테스트 결제 한 건 | `id` (주문 번호) | `account_id` → accounts (미정) | 탈퇴 때 결제 기록 처리 (PRD 10장) |
+| `social_accounts` 소셜 계정 | 계정에 연결된 소셜 로그인 하나 (제공자 + 제공자 쪽 사용자 번호는 중복 금지) | `id` (숫자) | `account_id` → accounts (같이 삭제) | 같은 이메일의 기존 계정과 합칠지, 이메일을 주지 않는 제공자, 탈퇴 재확인 (PRD 10장) |
 
 ## 3. 설계 결정
 
@@ -258,7 +279,7 @@ erDiagram
 
 | 규칙 | 내용 | 이유 |
 |---|---|---|
-| ID 타입 | URL·쿠키로 밖에 나가는 ID는 UUID (게스트, 대화, 메시지, 분석 작업). 안에서만 쓰는 ID는 자동 증가 숫자 (계정, 토큰, 인용, 피드백) | 숫자 ID가 URL에 보이면 다음 번호를 추측하기 쉽다. 주인 확인(404)에 한 겹을 더한다. 계정 ID는 JWT에 들어가지만 서명 때문에 바꿀 수 없어 숫자로 둔다 |
+| ID 타입 | URL·쿠키로 밖에 나가는 ID는 UUID (게스트, 대화, 메시지, 분석 작업). 안에서만 쓰는 ID는 자동 증가 숫자 (계정, 토큰, 이메일 인증, 인용, 피드백) | 숫자 ID가 URL에 보이면 다음 번호를 추측하기 쉽다. 주인 확인(404)에 한 겹을 더한다. 계정 ID는 JWT에 들어가지만 서명 때문에 바꿀 수 없어 숫자로 둔다 |
 | 시각 | 일시는 UTC(`timestamptz`)로 저장하고 화면에서 한국 시간으로 바꾼다. 날짜(`visit_date`, `stat_date`)는 한국 날짜 | 이용 한도가 한국 자정에 초기화된다 (FR-15) |
 | 삭제 | 삭제 표시 칸 없이 실제로 지운다. `created_at`은 모든 테이블, `updated_at`은 값이 바뀌는 테이블에만 | 탈퇴·대화 삭제는 "바로 삭제"로 정했다 (결정 [36], FR-05) |
 | 이름 | 테이블은 복수형 소문자, PK는 `id`, 외래 키는 `<테이블 단수>_id`, 일시 `_at`, 날짜 `_date`, 개수 `_count` | 같은 한글은 같은 영문으로 (용어 사전) |
@@ -304,6 +325,13 @@ erDiagram
 
 계산할 수 있는 값 중 위 목록에 없는 것은 저장하지 않는다: 이용 등급, 총 방문자(회원 + 게스트), 누적 방문자, 조각·조문의 글자 수.
 
+### 3.7 이메일 인증, 비밀번호 없는 계정, 잘린 답변
+
+- **인증했는지는 일시 한 칸으로**: `accounts.email_verified_at`이 비어 있으면 인증 전이고 로그인할 수 없다 (결정 [41]). 여부(예/아니오) 대신 일시를 두면 언제 인증했는지가 남아, 가입 수를 인증한 날 기준으로 셀 수 있다.
+- **토큰은 계정 칸이 아니라 따로**: 인증 메일의 토큰은 `email_verifications`에 해시만 저장한다 (refresh 토큰과 같은 방식). 토큰마다 만료 시각과 쓴 시각이 있고, 다시 보내면 새 토큰이 생기기 때문이다. 토큰 원문은 메일로만 나간다.
+- **비밀번호 해시는 비어 있을 수 있다**: 2순위 소셜 로그인 회원은 비밀번호가 없다 (결정 [42]). 1순위에서는 항상 채워진다. `social_accounts`는 2순위에 만든다.
+- **잘린 답변**: `messages.truncated`는 답변이 길이 상한에 걸려 끊겼는지다 (결정 [40]). 답변 메시지에만 채우고, 대화를 다시 열 때 안내를 보이는 데 쓴다.
+
 ## 4. 아직 정하지 않은 것
 
 | 항목 | 언제 |
@@ -312,3 +340,4 @@ erDiagram
 | 키워드 검색(BM25)용 칸이나 인덱스 | 검색 방식 실험 후 (결정 [18]) |
 | `analysis_jobs`의 보관 기간과 행별 결과 테이블, 사진 사용 횟수를 어디서 셀지 | 2순위 설계 |
 | `payments`를 탈퇴 때 지울지 계정 없이 남길지, 요금제 테이블 | 2순위 설계 (PRD 10장) |
+| `social_accounts`: 같은 이메일의 기존 계정과 합칠지, 제공자가 이메일을 주지 않을 때 `accounts.email`을 필수로 둘지 | 2순위 설계 (PRD 10장, 결정 [42]) |
